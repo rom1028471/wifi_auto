@@ -1,0 +1,39 @@
+# Go server
+photosync-server/photosync-server.exe
+photosync-server/photosync.db
+photosync-server/devices.json
+photosync-server/api_key.txt
+photosync-server/cert.pem
+photosync-server/key.pem
+photosync-server/photos/
+
+# Android
+photosync-android/.gradle/
+photosync-android/build/
+photosync-android/app/build/
+photosync-android/app/release/
+photosync-android/local.properties
+photosync-android/.idea/workspace.xml
+photosync-android/.idea/tasks.xml
+photosync-android/.idea/gradle.xml
+photosync-android/.idea/assetWizardSettings.xml
+photosync-android/.idea/dictionaries
+photosync-android/.idea/libraries
+photosync-android/.idea/caches
+photosync-android/.idea/navEditor.xml
+photosync-android/.idea/deploymentTargetSelector.xml
+*.iml
+*.hprof
+
+# Signing
+*.jks
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+*.swp
+*.swo
+*~

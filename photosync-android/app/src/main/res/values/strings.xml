@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhotoSync</string>
+    <string name="settings_title">Настройки</string>
+
+    <!-- Main Activity -->
+    <string name="status_connected">Подключено</string>
+    <string name="status_disconnected">Нет подключения</string>
+    <string name="files_to_sync">Файлов к синхронизации: %d</string>
+    <string name="files_deletable">Файлов можно удалить: %d</string>
+    <string name="btn_sync">Синхронизировать</string>
+    <string name="progress_uploading">Загрузка %d из %d...</string>
+    <string name="progress_scanning">Сканирование файлов...</string>
+    <string name="progress_calculating">Вычисление хешей...</string>
+    <string name="progress_checking">Проверка с сервером...</string>
+
+    <!-- Settings Activity -->
+    <string name="server_address_hint">192.168.1.100</string>
+    <string name="server_port_hint">8743</string>
+    <string name="api_key_hint">API ключ</string>
+    <string name="btn_test_connection">Проверить подключение</string>
+    <string name="media_sources_title">Источники медиа</string>
+    <string name="source_camera">Камера (DCIM/Camera)</string>
+    <string name="source_screenshots">Скриншоты (Pictures/Screenshots)</string>
+    <string name="source_downloads">Загрузки (Download)</string>
+    <string name="allow_delete_title">Разрешить удаление файлов с телефона</string>
+    <string name="allow_delete_description">Файлы удаляются только после 14 дней хранения на сервере</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="label_server_address">Адрес сервера</string>
+    <string name="label_server_port">Порт</string>
+    <string name="label_api_key">API ключ</string>
+
+    <!-- Messages -->
+    <string name="connection_success">Подключено успешно!</string>
+    <string name="connection_failed">Ошибка подключения: %s</string>
+    <string name="settings_saved">Настройки сохранены</string>
+    <string name="configure_server_title">Настройте подключение</string>
+    <string name="configure_server_message">Для работы приложения необходимо настроить подключение к серверу</string>
+    <string name="btn_open_settings">Открыть настройки</string>
+    <string name="permissions_required">Для работы приложения необходим доступ к медиафайлам</string>
+    <string name="sync_complete">Синхронизация завершена: загружено %d, удалено %d</string>
+    <string name="sync_failed">Ошибка синхронизации: %s</string>
+    <string name="delete_confirmation">Удалить %d файлов с телефона?</string>
+
+    <!-- Auto Sync Settings -->
+    <string name="auto_sync_title">Автосинхронизация</string>
+    <string name="auto_sync_enable_title">Включить автосинхронизацию</string>
+    <string name="auto_sync_enable_description">Автоматически синхронизировать при подключении к домашнему Wi-Fi</string>
+    <string name="auto_sync_wifi_title">Домашняя Wi-Fi сеть</string>
+    <string name="auto_sync_wifi_hint">Название сети (SSID)</string>
+    <string name="auto_sync_wifi_description">Синхронизация запустится только при подключении к этой сети</string>
+    <string name="auto_sync_charging_title">Только при зарядке</string>
+    <string name="auto_sync_charging_description">Синхронизировать только когда телефон заряжается</string>
+    <string name="auto_sync_current_wifi">Текущая сеть: %s</string>
+    <string name="auto_sync_use_current">Использовать текущую</string>
+
+    <!-- Auto Delete Settings -->
+    <string name="auto_delete_title">Автоудаление</string>
+    <string name="auto_delete_enable_title">Автоматическое удаление</string>
+    <string name="auto_delete_enable_description">Удалять файлы с телефона после синхронизации</string>
+    <string name="auto_delete_days_title">Дней на сервере до удаления</string>
+    <string name="auto_delete_days_description">Файл удалится с телефона только если он хранится на сервере указанное число дней</string>
+</resources>
